@@ -1,0 +1,2 @@
+# OPIS
+Napisati program koji služi za prikaz i pregled država svijeta. Napisati servis koji se spaja na https://restcountries.eu/rest/v2/all i u bazu importa informacije o državi. Nakon importa, korisnik može sam urediti (CRUD) informacije o državi, pogledati njen profil (novi prozor) i pogledati državu na geografskoj karti. U profilu države omogućiti pretvorbu valute iz Kune u službenu valutu države prema tečaju koji se svaki dan u 07.00h importa u bazu pozivom REST api-ja https://openexchangerates.org/api/latest.json?app_id= 
